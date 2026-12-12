@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "channel": "preview",
+  "source": {
+    "repository": "fiverocks-dev/shoes-vs-zombies",
+    "sha": "886726904c0a1cbc834e44614bd1ae71832654ee",
+    "workflow": ".github/workflows/private-main-preview-candidate.yml",
+    "runId": "48991748621",
+    "runAttempt": "1"
+  },
+  "createdAt": "2026-12-12T15:30:16.254Z",
+  "toolchain": {
+    "node": "v22.22.0",
+    "npm": "10.9.4",
+    "vite": "7.3.8",
+    "runnerOS": "linux"
+  },
+  "files": [
+    {
+      "path": "preview/admin/assets/index-BYyk8QYd.js",
+      "bytes": 21850,
+      "sha256": "c4b73e75f46584c043669af91dfb37059a3c59053ea8e40a7ad5e36a3d52db82"
+    },
+    {
+      "path": "preview/admin/assets/index-s4YZyjr7.css",
+      "bytes": 1732,
+      "sha256": "1c80768415527450b8c4b202e39c9f25eb8a90061a22e42ba254cd283ab05fe3"
+    },
+    {
+      "path": "preview/admin/index.html",
+      "bytes": 2904,
+      "sha256": "a965223a6ee55319253f4a8fbff1becfa7415a4d05b3ce88cec69c79a11f2b49"
+    },
+    {
+      "path": "preview/assets/index-1PpVQk-B.css",
+      "bytes": 2635,
+      "sha256": "fc90e87ec8705cc2a456b07e6720014c84cbeb110d341ce4ab2a477884da685b"
+    },
+    {
+      "path": "preview/assets/index-CkH1ZYS6.js",
+      "bytes": 22517,
+      "sha256": "3e7a3a407a6ed3f529c39201d3c4e889f8e89806e38eb7e4ff9d9fadbe3e14dc"
+    },
+    {
+      "path": "preview/index.html",
+      "bytes": 2114,
+      "sha256": "59eeb2bdc79088d895d645c36155ef6c265afcc22d00b17997df88bf8925d601"
+    }
+  ]
+}
