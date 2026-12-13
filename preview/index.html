@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shoes vs Zombies</title>  <script type="module" crossorigin src="./assets/index-CkH1ZYS6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-1PpVQk-B.css">
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shoes vs Zombies</title>  <script type="module" crossorigin src="./assets/index-DlSyCOO7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CR7sGfDf.css">
 </head>
 <body><main><header><h1>Shoes vs Zombies</h1><span id="stage-state">STAGE 1/4</span></header>
-<canvas id="game" width="960" height="540" aria-label="왼쪽 주인공과 오른쪽 좀비의 전투 화면"></canvas>
-<section class="controls" aria-label="전투 조작"><div class="hud"><p><span id="player-state">HP</span> · <span id="points-state">구매 포인트 0</span> · <span id="resource-state">발사 재화 0</span></p><p><span id="target-state">좀비</span> · <span id="effect-state">빙결 0</span></p><p id="status" role="status">기본 신발 준비</p><p id="shop-state" hidden></p><p id="save-state" aria-live="polite"></p></div>
-<div class="actions"><button id="attack-basic" type="button" aria-disabled="false"><strong>기본 신발 발사</strong><small id="shoe-state">착용 · 발사 가능</small><small>Space · 1 / 터치</small></button>
-<button id="attack-damage" type="button" aria-disabled="true" hidden><strong>강화 신발 발사</strong><small id="damage-state"></small><small>2 / 터치</small></button>
-<button id="attack-freeze" type="button" aria-disabled="true" hidden><strong>빙결 신발 발사</strong><small id="freeze-state"></small><small>3 / 터치</small></button>
-<button id="attack-pierce" type="button" aria-disabled="true" hidden><strong>관통 신발 발사</strong><small id="pierce-state"></small><small>4 / 터치</small></button>
-<button id="collect-item" type="button" hidden>아이템 획득</button><button id="buy-damage" type="button" hidden>강화 신발 구매</button><button id="buy-freeze" type="button" hidden>빙결 신발 구매</button><button id="buy-pierce" type="button" hidden>관통 신발 구매</button><button id="stage-action" type="button" hidden>다음 스테이지</button></div></section>
+<canvas id="game" tabindex="0" width="960" height="540" aria-label="왼쪽 주인공과 오른쪽 좀비의 전투 화면"></canvas>
+<section class="controls" aria-label="전투 조작"><div class="hud"><p><span id="player-state">HP</span> · <span id="points-state">구매 포인트 0</span> · <span id="resource-state">발사 재화 0</span></p><p><span id="target-state">좀비</span> · <span id="effect-state">빙결 0</span></p><p id="status" role="status">기본 신발 준비</p><span id="bird-feedback" aria-live="polite"></span><p id="shop-state" hidden></p><p id="save-state" aria-live="polite"></p></div>
+<div class="actions"><button id="attack-basic" type="button" aria-disabled="false"><strong>기본 신발 발사</strong><small id="shoe-state">착용 · 발사 가능</small><progress id="cooldown-basic" class="cooldown-meter" max="1" value="1" aria-hidden="true"></progress><small>Space · 1 / 터치</small></button>
+<button id="attack-damage" type="button" aria-disabled="true" hidden><strong>강화 신발 발사</strong><small id="damage-state"></small><progress id="cooldown-damage" class="cooldown-meter" max="1" value="1" aria-hidden="true"></progress><small>2 / 터치</small></button>
+<button id="attack-freeze" type="button" aria-disabled="true" hidden><strong>빙결 신발 발사</strong><small id="freeze-state"></small><progress id="cooldown-freeze" class="cooldown-meter" max="1" value="1" aria-hidden="true"></progress><small>3 / 터치</small></button>
+<button id="attack-pierce" type="button" aria-disabled="true" hidden><strong>관통 신발 발사</strong><small id="pierce-state"></small><progress id="cooldown-pierce" class="cooldown-meter" max="1" value="1" aria-hidden="true"></progress><small>4 / 터치</small></button>
+<button id="upgrade-recharge" type="button">충전 속도</button><button id="upgrade-capacity" type="button">코인 용량</button><button id="ceiling-recharge" type="button" hidden>충전 속도 한도</button><button id="ceiling-capacity" type="button" hidden>코인 용량 한도</button><button id="buy-damage" type="button" hidden>강화 신발 구매</button><button id="buy-freeze" type="button" hidden>빙결 신발 구매</button><button id="buy-pierce" type="button" hidden>관통 신발 구매</button><button id="stage-action" type="button" hidden>다음 스테이지</button></div></section>
 </main></body></html>

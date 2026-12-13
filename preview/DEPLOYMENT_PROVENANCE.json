@@ -3,12 +3,12 @@
   "channel": "preview",
   "source": {
     "repository": "fiverocks-dev/shoes-vs-zombies",
-    "sha": "886726904c0a1cbc834e44614bd1ae71832654ee",
+    "sha": "c21c7a5236037e0e403949658c453d842340cec7",
     "workflow": ".github/workflows/private-main-preview-candidate.yml",
-    "runId": "48991748621",
+    "runId": "49112328027",
     "runAttempt": "1"
   },
-  "createdAt": "2026-12-12T15:30:16.254Z",
+  "createdAt": "2026-12-13T12:57:31.866Z",
   "toolchain": {
     "node": "v22.22.0",
     "npm": "10.9.4",
@@ -17,34 +17,34 @@
   },
   "files": [
     {
-      "path": "preview/admin/assets/index-BYyk8QYd.js",
-      "bytes": 21850,
-      "sha256": "c4b73e75f46584c043669af91dfb37059a3c59053ea8e40a7ad5e36a3d52db82"
+      "path": "preview/admin/assets/index-9DlJmu3y.js",
+      "bytes": 35968,
+      "sha256": "040b849ed1df4b221b642738773f01dbb90bba64b4ad8673467a0674a3dc2473"
     },
     {
-      "path": "preview/admin/assets/index-s4YZyjr7.css",
-      "bytes": 1732,
-      "sha256": "1c80768415527450b8c4b202e39c9f25eb8a90061a22e42ba254cd283ab05fe3"
+      "path": "preview/admin/assets/index-qXLcpnUF.css",
+      "bytes": 3310,
+      "sha256": "feefdea38b23b389b98a231e420645be5fdcd455f324b55f8b3a0f4a95c5e765"
     },
     {
       "path": "preview/admin/index.html",
-      "bytes": 2904,
-      "sha256": "a965223a6ee55319253f4a8fbff1becfa7415a4d05b3ce88cec69c79a11f2b49"
+      "bytes": 3513,
+      "sha256": "de2b0e7acea6a70a275c8de34066465a66cee3706f8bfdca24385776242d3603"
     },
     {
-      "path": "preview/assets/index-1PpVQk-B.css",
-      "bytes": 2635,
-      "sha256": "fc90e87ec8705cc2a456b07e6720014c84cbeb110d341ce4ab2a477884da685b"
+      "path": "preview/assets/index-CR7sGfDf.css",
+      "bytes": 3474,
+      "sha256": "1c2fd108756674de199cdb3a7d5e7322cfff9fa73794e01fe86a26af1fe69108"
     },
     {
-      "path": "preview/assets/index-CkH1ZYS6.js",
-      "bytes": 22517,
-      "sha256": "3e7a3a407a6ed3f529c39201d3c4e889f8e89806e38eb7e4ff9d9fadbe3e14dc"
+      "path": "preview/assets/index-DlSyCOO7.js",
+      "bytes": 35712,
+      "sha256": "80160889f5762276ce023013a03d193e84b660b130fd7f86b648cf8e17b456e9"
     },
     {
       "path": "preview/index.html",
-      "bytes": 2114,
-      "sha256": "59eeb2bdc79088d895d645c36155ef6c265afcc22d00b17997df88bf8925d601"
+      "bytes": 2805,
+      "sha256": "3ca51216f3ecedb222279c7d6a597be9e255b55d7762912c8e4968712b0b339d"
     }
   ]
 }
